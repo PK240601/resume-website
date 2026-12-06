@@ -10,13 +10,14 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/sonal-sabu-thattil-99a71921b/',
   github: 'https://github.com/PK240601',
   status: 'Open to LLM engineering & agentic AI roles',
+  credential: 'Claude Certified Architect – Professional',
   rotating: ['agentic workflows', 'tool-calling agents', 'RAG pipelines', 'prompt evals', 'production LLM apps'],
   summary:
-    "Junior AI/ML Engineer at Tata Consultancy Services building agentic AI solutions. I focus on LLM engineering: agentic workflows, prompt design and getting models into production. I hold 5 cloud and AI certifications across AWS, Microsoft Azure and Anthropic, and I'm preparing for Claude Certified Architect – Professional.",
+    "Junior AI/ML Engineer at Tata Consultancy Services building agentic AI solutions. I focus on LLM engineering: agentic workflows, prompt design and getting models into production. I hold 6 cloud and AI certifications across AWS, Microsoft Azure and Anthropic, including Claude Certified Architect – Professional.",
 }
 
 export const stats = [
-  { value: 5, label: 'Cloud & AI certifications' },
+  { value: 6, label: 'Cloud & AI certifications' },
   { value: 3, label: 'Platforms: AWS, Azure, Anthropic' },
   { value: 2, label: 'LLM projects shipped' },
   { value: 2026, label: 'Joined TCS, February', plain: true },
@@ -71,12 +72,12 @@ export const skills = [
 ]
 
 export const certifications = [
+  { name: 'Claude Certified Architect – Professional', issuer: 'Anthropic', level: 'Professional', done: true, featured: true },
   { name: 'Claude Certified Developer – Foundations', issuer: 'Anthropic', code: 'CCDV-F', done: true },
   { name: 'Claude Certified Associate – Foundations', issuer: 'Anthropic', done: true },
   { name: 'AWS Certified AI Practitioner', issuer: 'AWS', done: true },
   { name: 'AWS Certified Cloud Practitioner', issuer: 'AWS', done: true },
   { name: 'AI-901: Azure AI Fundamentals', issuer: 'Microsoft', done: true },
-  { name: 'Claude Certified Architect – Professional', issuer: 'Anthropic', done: false },
 ]
 
 export const education = {

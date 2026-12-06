@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion, useReducedMotion, useScroll, useTransform } from 'framer-motion'
-import { ArrowDown, Check, Copy, MapPin } from 'lucide-react'
+import { ArrowDown, BadgeCheck, Check, Copy, MapPin } from 'lucide-react'
 import { profile } from '../data'
 import { useCopy } from '../hooks'
 import { GitHubIcon, LinkedInIcon, ease } from './ui'
@@ -171,9 +171,12 @@ export default function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 1, delay: 1.1 }}
-            className="mt-8 flex items-center gap-1.5 font-mono text-xs text-muted"
+            className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 font-mono text-xs text-muted"
           >
-            <MapPin size={13} /> {profile.location}
+            <span className="flex items-center gap-1.5"><MapPin size={13} /> {profile.location}</span>
+            <a href="#certifications" className="flex items-center gap-1.5 text-[#d97757] transition hover:underline underline-offset-4">
+              <BadgeCheck size={13} /> {profile.credential}
+            </a>
           </motion.p>
         </div>
 
