@@ -1,19 +1,24 @@
 # resume-website
 
-Personal resume website. Plain HTML + CSS, no build step.
+Personal resume site for Sonal Sabu Thattil. Built with React, Vite, Tailwind CSS v4 and Framer Motion.
+
+Live: https://pk240601.github.io/resume-website/
 
 ## Run locally
-Open `index.html` in a browser, or:
 
 ```bash
-python -m http.server 8000
-# visit http://localhost:8000
+npm install
+npm run dev        # http://localhost:5173/resume-website/
+npm run build      # production build in dist/
+npm run preview    # serve the build
 ```
 
-## Deploy with GitHub Pages
-1. Repo **Settings → Pages**
-2. Source: **Deploy from a branch**, branch `main`, folder `/ (root)`
-3. Site goes live at `https://PK240601.github.io/resume-website/`
+## Edit content
 
-## Edit
-Replace the placeholder text in `index.html`. Styles live in `style.css`.
+All text (summary, experience, projects, skills, certifications, contact) lives in `src/data.js`.
+Sections are in `src/components/`, theme colours in `src/index.css`.
+
+## Deploy
+
+Pushing to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to GitHub Pages.
+One-time setup: repo **Settings → Pages → Build and deployment → Source: GitHub Actions**.
